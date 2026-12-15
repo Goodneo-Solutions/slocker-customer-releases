@@ -18,13 +18,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "SLockerCustomer",
-            url: "https://github.com/Goodneo-Solutions/slocker-customer-releases/releases/download/0.2.10/SLockerCustomer.xcframework.zip",
-            checksum: "45124da7180e63039cd3b896c7f7c526d256847eddf27ddecf12fde23c8c59a8"
+            url: "https://github.com/Goodneo-Solutions/slocker-customer-releases/releases/download/0.2.11/SLockerCustomer.xcframework.zip",
+            checksum: "727e1578199e44cd77564edd88949b34b8dac2a3fee28b84ce1e42efe400ff7b"
         ),
         .binaryTarget(
             name: "SLockerUI",
-            url: "https://github.com/Goodneo-Solutions/slocker-customer-releases/releases/download/0.2.10/SLockerUI.xcframework.zip",
-            checksum: "0a72c0b3ae58ab07265d20b5ceace81dd88b9a00dfe11e626357916721948a89"
+            url: "https://github.com/Goodneo-Solutions/slocker-customer-releases/releases/download/0.2.11/SLockerUI.xcframework.zip",
+            checksum: "0debc36394c8c7a1d2f5be9adde0fb5267559e6292d0aa5f26140c4f2e8e78f1"
         ),
         // A binary target cannot name dependencies: these two empty targets bring SApp and SAppUI into the products.
         .target(name: "SLockerCustomerSApp", dependencies: [.product(name: "SApp", package: "sapp-releases")], path: "Sources/SLockerCustomerSApp"),
